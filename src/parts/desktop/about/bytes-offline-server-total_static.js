@@ -1,1 +1,0 @@
-return new TextEncoder().encode(_.artifact).length

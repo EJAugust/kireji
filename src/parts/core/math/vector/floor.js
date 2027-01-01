@@ -1,1 +1,0 @@
-return Vector.operate(VECTOR_OR_NUMBER, x => Math.floor(x))

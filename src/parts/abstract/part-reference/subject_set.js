@@ -1,1 +1,0 @@
-thisPartReference.ensureRID(BigInt(allParts.indexOf(PART_IN)))

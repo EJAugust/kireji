@@ -1,1 +1,0 @@
-return "#" + Color.blendHex(Color.bg.slice(1), "cfcfcf", "multiply")

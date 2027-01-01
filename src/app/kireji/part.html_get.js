@@ -1,1 +1,0 @@
-return KirejiToolBar["part.html"] + KirejiSidebar["part.html"] + KirejiEditor["part.html"]

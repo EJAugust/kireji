@@ -1,1 +1,0 @@
-return `data-onclick="${HTML.sanitizeAttr(JSON.stringify([thisPart.host, ACTION_NAME, ...ARGS]))}"`

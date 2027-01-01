@@ -1,1 +1,0 @@
-Menu.element.setAttribute("style", Menu.arm.style)

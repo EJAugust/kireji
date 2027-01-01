@@ -1,4 +1,0 @@
-return [
- KirejiTabGroup,
- Abstract.permutation
-]

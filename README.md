@@ -11,6 +11,14 @@ The Kireji Project poses a question: **What if we could treat every web page as 
 | **Kireji** | **Web Framework - ★ You are here<br><sup>A reactive web framework with MPHF routing</sup>**
 | [Demo](https://github.com/kireji-app/demo#readme) | [Ecosystem<br><sup>An example ecosystem demonstrating the project](https://github.com/kireji-app/demo#readme)</sup>
 
+## Combining local trees
+
+Add `"modules": ["../kireji-studio"]` to the project's `kireji.json`. Each entry names a local folder containing `src/`, relative to the project root. For a single build, `kireji build --modules ../first,../second` replaces the configured list. List dependencies explicitly in the order they should apply.
+
+The packer merges the framework, each listed tree, then the project's own `src/`. Directories combine. Later properties win, with getters and setters overridden independently. Delete a project override and rebuild to reveal the previous definition.
+
+Artifacts include compressed framework and module sources, **including overridden content**. Only include modules whose contents you intend to distribute. The packed CLI prefers local modules and falls back to the embedded copy when the same module path is absent. It still needs the project config and source directory. No registry access is required.
+
 ## Usage
 
 > <sub>Note: This framework is currently in alpha. Expect breaking changes with each version. Check out the [Demo Ecosystem](https://github.com/kireji-app/demo#readme) to see a live project that uses this framework. Check back later to see if the framework has advanced into beta.</sub>
@@ -35,25 +43,25 @@ kireji build [options]
 kireji --help
 ```
 
-More documentation is coming soon about how to define parts and components, work with the framework's premade parts and components, and make use of the framework's premade apps (like Kireji Viewer which intimately integrates with your project and allow you to inspect it in real-time) and games (like Minos, a simple polyomino game).
+More documentation is coming soon about how to define domains and parts, work with the framework's premade domains and parts, and make use of the framework's premade apps (like Kireji Viewer which intimately integrates with your project and allow you to inspect it in real-time) and games (like Minos, a simple polyomino game).
 
 ## Implementation
 
-This framework uses the **MPHF Coordinate System** to assign a unique, gap-free coordinate to every valid point in a space constrained by its part definitions. It uses the **MVC paradigm** to efficiently update the DOM. It uses a **packing mechanism** to create single-artifact builds. It provides a library of **premade parts and components** including a **web server** and **service worker** to bootstrap the development process.
+This framework uses the **MPHF Coordinate System** to assign a unique, gap-free coordinate to every valid point in a space constrained by its domain definitions. It uses the **MVC paradigm** to efficiently update the DOM. It uses a **packing mechanism** to create single-artifact builds. It provides a library of **premade domains and parts** including a **web server** and **service worker** to bootstrap the development process.
 
-### Parts
-Parts act to refine the "Total Software Space" into a manageable set of **algebraically constrained, functional apps.**
+### Domains
+Domains act to refine the "Total Software Space" into a manageable set of **algebraically constrained, functional apps.**
 
 This refinement is designed to provide:
 - **Guaranteed Functionality:** Ensuring every coordinate represents a stable, working app.
 - **Comprehensive Deep Linking:** Allowing every coordinate to be bookmarked and shared, retaining a full, multi-origin session state in the most compressed URL possible without reliance on cookies, servers, or user tracking.
-- **Part Encapsulation:** Defining apps as assemblies of stateful parts built on the MPHF-MVC backbone. Parts assemble like LEGO® bricks, each assembly representing its own configuration space.
+- **Domain Encapsulation:** Defining apps as assemblies of stateful domains built on the MPHF-MVC backbone. Domains assemble like LEGO® bricks, each assembly representing its own configuration space.
 - **Reactive Navigation:** Ensuring navigation from one coordinate to another changes only the page elements that need to change to reflect the new position.
-- **Simple Organization Structure** Expressing all behavior and resources as one of four kinds of _component_: `data`, `action`, `accessor`, and `part`. A part is are _named component set_ with a configuration space. Each component belongs to exactly one part and parts can inherit the component sets of other parts.
+- **Simple Organization Structure** Expressing all behavior and resources as one of four kinds of _part_: `data`, `action`, `accessor`, and `domain`. A domain is are _named part set_ with a configuration space. Each part belongs to exactly one domain and domains can inherit the part sets of other domains.
 
 ### Namespacing
 
-Parts are assigned a unique namespace based on the Domain Name System (DNS):
+Domains are assigned a unique namespace based on the Domain Name System (DNS):
 
 ```js
 _.com.example
@@ -62,23 +70,23 @@ _.com.example.www.home
 _.com.example.www.blog
 ```
 
-This that relates them to a specific web app's domain name and organizes all the parts in world into one global namespace.
+This that relates them to a specific web app's domain name and organizes all the domains in world into one global namespace.
 ### Built-in Parts
 
-The framework's main part is the root of the ecosystem part hierarchy, corresponding to the DNS root zone. It is available in all scripts via the global object `_` and hosts both kireji native and user-defined parts and components.
+The framework's main domain is the root of the ecosystem domain hierarchy, corresponding to the DNS root zone. It is available in all scripts via the global object `_` and hosts both kireji native and user-defined domains and parts.
 
 #### Abstract Parts
-These parts create basic functionality and are provided by kireji to handle the majority of state space arithmetic and reactive state propagation under the hood:
+These domains create basic functionality and are provided by kireji to handle the majority of state space arithmetic and reactive state propagation under the hood:
 
 ```js
-_.parts.abstract.mix
-_.parts.abstract.match
-_.parts.abstract.clip
+_.parts.abstract.a-mix
+_.parts.abstract.a-match
+_.parts.abstract.a-clip
 ...
 ```
 
 #### Core Parts
-These parts provide fundamental behaviors like an HTTP server with server-side rendering, a service worker that keeps the app offline, and other functionality:
+These domains provide fundamental behaviors like an HTTP server with server-side rendering, a service worker that keeps the app offline, and other functionality:
 ```js
 _
 _.parts.core.server

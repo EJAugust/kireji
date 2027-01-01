@@ -2,8 +2,5 @@
  "compilerOptions": {
   "target": "esnext",
   "module": "commonjs"
- },
- "exclude": [
-  "lib/scope.js"
- ]
+ }
 }

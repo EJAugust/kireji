@@ -1,1 +1,0 @@
-return thisPart.modelFromRID(thisPart.rid)

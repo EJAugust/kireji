@@ -1,1 +1,0 @@
-return btoa(new TextEncoder("utf-8").encode(UTF_8).reduce((data, byte) => data + String.fromCharCode(byte), ""))

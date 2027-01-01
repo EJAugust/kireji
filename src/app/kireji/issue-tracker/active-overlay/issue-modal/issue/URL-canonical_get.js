@@ -1,1 +1,0 @@
-return `https://${KirejiIssueTracker.host}${thisKirejiIssue.canonicalPathname}`

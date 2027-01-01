@@ -1,1 +1,0 @@
-return MATRICES.reduce((acc, m) => acc.multiply(m))

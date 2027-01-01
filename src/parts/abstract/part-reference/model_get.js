@@ -1,1 +1,0 @@
-return thisPartReference.subject.host

@@ -1,1 +1,0 @@
-thisClip.stopPlayback()

@@ -1,1 +1,0 @@
-The `ls` command shows what subdomains and components are available at the currently occupied host. It has no arguments.

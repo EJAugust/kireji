@@ -1,1 +1,0 @@
-return Color.isLight ? Color.darkErAccent : Color.lightErAccent

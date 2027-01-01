@@ -1,1 +1,0 @@
-return Object.hasOwn(thisPart, "abstractTitle") ? thisPart.abstractTitle : undefined

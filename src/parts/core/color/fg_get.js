@@ -1,1 +1,0 @@
-return _.openTask[`${Color.isLight ? "light" : "dark"}FgTheme`]

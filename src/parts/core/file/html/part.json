@@ -1,8 +1,0 @@
-{
- "name": "HTML",
- "actions": {
-  "attr-sanitize": [
-   "STRING"
-  ]
- }
-}

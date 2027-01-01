@@ -1,1 +1,0 @@
-return thisPart.ensureRID(thisPart.cardinality - 1n, SKIP_RUNTIME_STATE_DISTRIBUTION)

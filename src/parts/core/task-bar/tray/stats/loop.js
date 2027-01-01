@@ -1,1 +1,0 @@
-Stats.element.textContent = Client.fps

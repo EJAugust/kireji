@@ -35,12 +35,12 @@
    "type": "integer",
    "default": 3000
   },
-  "defaultHost": {
-   "description": "The host of the desired default app. The server will redirect to this when testing locally.",
+  "defaultHostname": {
+   "description": "The hostname of the desired default app. The server will redirect to this when testing locally.",
    "type": "string"
   },
-  "publicHosts": {
-   "description": "The array of hosts which are reachable publicly by DNS records.",
+  "publicHostnames": {
+   "description": "The array of hostnames which are reachable publicly by DNS records.",
    "type": "array",
    "items": {
     "type": "string"
@@ -57,11 +57,6 @@
    "type": "integer",
    "default": 0
   },
-  "repositoryUrl": {
-   "description": "The URL to a public git repository where the project can be explored. Used by the built-in framework apps for creating external links.",
-   "type": "string",
-   "default": ""
-  },
   "includeWarning": {
    "description": "If enabled, a warning line appears at the top of the client at all times reporting that the current build is in development and may be unstable.",
    "type": "boolean",
@@ -73,42 +68,37 @@
    "default": 0
   },
   "modelTestDepth": {
-   "description": "The integer number of random RID tests to apply to each instance part during the model and route assignment phase of build validation.",
+   "description": "The integer number of random RID tests to apply to each controller during the model and route assignment phase of build validation.",
    "type": "integer",
    "default": 0
   },
-  "resetLocalState": {
-   "description": "If enabled, the client will reset to their landing hash whenever the service worker is replaced.",
-   "type": "boolean",
-   "default": true
-  },
-  "includeEra": {
-   "description": "Determines which era mode features will be included in the ecosystem.",
+  "includeTheme": {
+   "description": "Determines which themes will be included in the ecosystem.",
    "type": "string",
    "oneOf": [
     {
      "const": "none",
-     "description": "The era part will never be included."
+     "description": "The theme selector will never be included."
     },
     {
-     "const": "vintage",
-     "description": "Modern mode will never be included."
+     "const": "nostalgic",
+     "description": "The \"modern\" theme will never be included."
     },
     {
      "const": "modern",
-     "description": "Vintage mode will never be included."
+     "description": "The \"nostalgic\" theme will never be included."
     },
     {
      "const": "debug-modern",
-     "description": "Modern mode will only be included in local builds."
+     "description": "The \"modern\" theme will only be included in local builds."
     },
     {
-     "const": "debug-vintage",
-     "description": "Vintage mode will only be included in local builds."
+     "const": "debug-nostalgic",
+     "description": "The \"nostalgic\" theme will only be included in local builds."
     },
     {
      "const": "full",
-     "description": "The full era part will always be included."
+     "description": "The full theme collection will always be included."
     }
    ],
    "default": "full"
@@ -119,7 +109,7 @@
    "oneOf": [
     {
      "const": "none",
-     "description": "The color part will never be included."
+     "description": "The color domain will never be included."
     },
     {
      "const": "light",
@@ -139,7 +129,7 @@
     },
     {
      "const": "full",
-     "description": "The full color part will always be included."
+     "description": "The full color domain will always be included."
     }
    ],
    "default": "full"
@@ -171,24 +161,12 @@
    ],
    "default": "full"
   },
-  "includeKirejiApp": {
-   "type": "string",
-   "description": "Determines whether or not the Kireji IDE should be included in the ecosystem.",
-   "oneOf": [
-    {
-     "const": "none",
-     "description": "kireji.app will never be included."
-    },
-    {
-     "const": "full",
-     "description": "kireji.app will only be included in local builds."
-    },
-    {
-     "const": "demo",
-     "description": "kireji.app will always be included (used only for Demo Ecosystem)."
-    }
-   ],
-   "default": "full"
+  "modules": {
+   "type": "array",
+   "items": { "type": "string" },
+   "default": [],
+   "buildOnly": true,
+   "description": "Module roots relative to the project. Merge each src tree in order after the framework and before the project."
   },
   "includeMenuItems": {
    "type": "string",
@@ -212,8 +190,8 @@
  },
  "required": [
   "version",
-  "publicHosts",
-  "defaultHost"
+  "publicHostnames",
+  "defaultHostname"
  ],
  "additionalProperties": false
 }

@@ -1,1 +1,0 @@
-return Color.isLight ? _.openTask.darkAccentTheme : _.openTask.lightAccentTheme

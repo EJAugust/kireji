@@ -1,1 +1,0 @@
-return KirejiTabGroup.openTabs.length ? KirejiTabGroup.openTabs[KirejiTabGroup.activeTabIndex] : null

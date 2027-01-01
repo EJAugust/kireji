@@ -1,1 +1,0 @@
-return `<tray->${Stats["tray.html"]}${Tray.share["tray.html"]}${Tray.fullscreen["tray.html"]}${Clock["tray.html"]}</tray->`

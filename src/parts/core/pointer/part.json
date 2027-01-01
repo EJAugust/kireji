@@ -1,9 +1,0 @@
-{
- "name": "Pointer",
- "prototype": "facet.~",
- "actions": {
-  "handle": [
-   "POINTER_CONFIG"
-  ]
- }
-}

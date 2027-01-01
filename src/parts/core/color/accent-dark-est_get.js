@@ -1,1 +1,0 @@
-return "#" + Color.blendHex(Color.accent.slice(1), "6f6f6f", "multiply")

@@ -1,1 +1,0 @@
-return KirejiTabGroup.activeTab && BITMASK_NODE.subject === (KirejiTabGroup.activeTab.component.kind === "part" ? KirejiTabGroup.activeTab.component.value : KirejiTabGroup.activeTab.component[".."].value)

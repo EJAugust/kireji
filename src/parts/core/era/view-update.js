@@ -1,1 +1,0 @@
-Q("#era-css").innerHTML = Era["part.css"]

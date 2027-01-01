@@ -1,1 +1,0 @@
-return thisPart[".."]?.indexOf(thisPart) ?? -1

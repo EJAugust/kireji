@@ -1,1 +1,0 @@
-return Desktop.icons["part.html"]

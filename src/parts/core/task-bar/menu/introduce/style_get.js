@@ -1,1 +1,0 @@
-return "--menu-tween:" + (Number(thisPart.rid) / Number(thisPart.cardinality))

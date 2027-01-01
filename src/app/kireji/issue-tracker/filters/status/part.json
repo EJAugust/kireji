@@ -1,9 +1,0 @@
-{
- "name": "KirejiIssueFiltersStatus",
- "prototype": "mix.~",
- "order": [
-  "to-do",
-  "doing",
-  "done"
- ]
-}

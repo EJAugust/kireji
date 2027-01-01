@@ -1,1 +1,0 @@
-return thisPart.ensureRID(thisPart.modelToRID(MODEL), SKIP_RUNTIME_STATE_DISTRIBUTION)

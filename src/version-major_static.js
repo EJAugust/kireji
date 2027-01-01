@@ -1,1 +1,0 @@
-return +config.version.split(".")[0]

@@ -1,1 +1,0 @@
-return `${_.scope}${RID.toHash(INPUT_RID)}/`

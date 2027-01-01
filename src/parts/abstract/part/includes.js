@@ -1,1 +1,0 @@
-return SUBPART === thisPart[SUBPART.subdomain]

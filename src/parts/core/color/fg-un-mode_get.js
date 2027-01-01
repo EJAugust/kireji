@@ -1,1 +1,0 @@
-return Color.isLight ? Color.darkFg : Color.lightFg

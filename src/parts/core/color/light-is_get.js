@@ -1,1 +1,0 @@
-return Color.arm === Color.light // || Color.arm === Color.device && Color.device.isLight

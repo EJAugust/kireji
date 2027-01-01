@@ -1,1 +1,0 @@
-return config.publicHosts.length

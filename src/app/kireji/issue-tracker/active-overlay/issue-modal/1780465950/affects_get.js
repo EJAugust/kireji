@@ -1,4 +1,0 @@
-return [
- KirejiIssueFilters,
- KirejiIssuesActiveOverlay
-]

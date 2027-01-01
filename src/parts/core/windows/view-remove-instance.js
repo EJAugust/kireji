@@ -1,1 +1,0 @@
-debug('remove ' + INSTANCE.part.host + ' from windows views')

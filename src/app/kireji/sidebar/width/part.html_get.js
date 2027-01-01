@@ -1,1 +1,0 @@
-return `<width-handle ${KirejiSidebarWidth.pointAttr()}></width-handle>`

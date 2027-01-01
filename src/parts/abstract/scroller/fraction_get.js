@@ -1,1 +1,0 @@
-return Number(thisScroller.rid) / Number(thisScroller.cardinality - 1n)

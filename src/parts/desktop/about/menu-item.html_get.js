@@ -1,1 +1,0 @@
-return `<a ${_.openTask === AboutApp ? "disabled" : _.pointAttr()} href=https://${AboutApp.host}>About</a>`

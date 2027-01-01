@@ -1,1 +1,0 @@
-return `onpointerdown="${HTML.sanitizeAttr(`${thisPart.runtimeReference}.${ACTION_NAME}(event,this,...${serialize(ARGS)})`)}"`

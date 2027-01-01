@@ -1,9 +1,0 @@
-{
- "name": "Agent",
- "prototype": "facet.~",
- "actions": {
-  "fullscreen-toggle": [
-   "FORCE_STATE"
-  ]
- }
-}

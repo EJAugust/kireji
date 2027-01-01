@@ -1,1 +1,0 @@
-KirejiApp.container.setAttribute("style", KirejiSidebarWidth.style)

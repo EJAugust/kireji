@@ -1,1 +1,0 @@
-return new Vector.constructors.Vector4(...ARGS)

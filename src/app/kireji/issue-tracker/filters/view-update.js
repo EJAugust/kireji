@@ -1,1 +1,0 @@
-Q(".issue-table>scroller->scroll-content").innerHTML = KirejiIssueTracker["issues.html"]

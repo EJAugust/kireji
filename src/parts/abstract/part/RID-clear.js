@@ -1,1 +1,0 @@
-return thisPart.ensureRID(0n, SKIP_RUNTIME_STATE_DISTRIBUTION)

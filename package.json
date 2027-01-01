@@ -1,19 +1,15 @@
 {
  "name": "kireji",
- "version": "0.21.0",
- "description": "A web framework for stateful, entropy-perfect, multi-origin web apps. Currently in alpha. Expect breaking changes for version 0. Use with caution!",
+ "version": "0.24.0",
+ "description": "A web framework for stateful, entropy-perfect, multi-origin web apps. Currently in alpha.",
  "files": [
-  "bin/",
-  "lib/",
   "src/",
   "kireji.js",
   "README.md",
   "type.d.ts",
   "LICENSE.md",
-  "kireji.json",
   "package.json",
   "jsconfig.json",
-  "schema.part.json",
   "schema.kireji.json"
  ],
  "type": "commonjs",

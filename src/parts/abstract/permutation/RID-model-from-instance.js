@@ -1,1 +1,0 @@
-throw __error(`can't find action`)

@@ -1,1 +1,0 @@
-return config.publicHosts.filter(host => host !== Desktop.host).map(host => lookup(host))

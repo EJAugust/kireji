@@ -1,1 +1,0 @@
-return Sound.context.currentTime

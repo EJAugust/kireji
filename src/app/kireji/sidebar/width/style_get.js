@@ -1,1 +1,0 @@
-return `--sidebar-view-width:${Number(KirejiSidebarWidth.rid) + KirejiSidebarWidth.min}px`

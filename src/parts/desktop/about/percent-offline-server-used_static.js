@@ -1,1 +1,0 @@
-return Math.round(100 * AboutApp.offlineServerTotalBytes / AboutApp.offlineServerMaxBytes)

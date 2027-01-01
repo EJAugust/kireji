@@ -1,1 +1,0 @@
-return (Menu.closed.enabled ? "" : Menu["menu.html"]) + Menu["button.html"]

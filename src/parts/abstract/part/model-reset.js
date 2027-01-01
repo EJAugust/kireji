@@ -1,1 +1,0 @@
-return thisPart.setModel(thisPart.defaultModel, SKIP_RUNTIME_STATE_DISTRIBUTION)

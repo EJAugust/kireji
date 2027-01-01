@@ -1,1 +1,0 @@
-return KirejiIssuesActiveOverlay.arm === KirejiIssueModal ? KirejiIssueModal.arm.canonicalPathname : "/"

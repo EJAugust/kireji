@@ -1,1 +1,0 @@
-return allParts[Number(thisPartReference.rid)]

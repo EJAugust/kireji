@@ -1,1 +1,0 @@
-return thisPart.ensureRID(RID.random(thisPart.cardinality))

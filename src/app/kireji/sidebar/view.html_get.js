@@ -1,1 +1,0 @@
-return KirejiSidebar["header.html"] + KirejiSidebar.view["part.html"]
